@@ -1,0 +1,17 @@
+{
+    "name": "aquaculture",
+    "version": "1.0.0",
+    "description": "Aquaculture Water Monitoring System",
+    "private": true,
+    "scripts": {
+        "build:css": "tailwindcss -i assets/css/input.css -o assets/css/tailwind.css --minify",
+        "watch:css": "tailwindcss -i assets/css/input.css -o assets/css/tailwind.css --watch"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@tailwindcss/cli": "^4.2.1",
+        "tailwindcss": "^4.2.1"
+    }
+}

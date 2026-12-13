@@ -1,0 +1,61 @@
+# Dependencies
+node_modules/
+composer.lock
+package-lock.json
+
+# Compiled CSS (rebuild with: npm run build:css)
+assets/css/tailwind.css
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+.env.backup
+config/database.yml
+
+# Database Backups
+*.sql
+!database.sql
+
+# Logs
+logs/
+*.log
+tmp/
+temp/
+
+# Cache
+cache/
+.cache/
+
+# OS files
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.vscode/**
+.idea/
+*.sublime-*
+.idea/**
+
+# Session Files
+sessions/
+*.sess
+
+# Uploaded Files (optional)
+uploads/
+tmp/
+
+# Backup Files
+*.bak
+*.backup
+*.old
+
+# PHP Composer
+vendor/
+composer.json.lock
